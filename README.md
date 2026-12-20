@@ -1,6 +1,6 @@
 # Harmonic Flow
 
-**Interactive harmonic mixing tool for DJs.**
+**Interactive Camelot wheel for harmonic mixing, DJ set preparation and live performance on Windows.**
 
 **v1.2.0-beta · Windows · GPL-3.0-or-later**
 
@@ -61,6 +61,12 @@ py -3 -m venv .venv
 ```
 
 The dependency list is based on the imports in the published source; a pinned, tested environment is not yet documented.
+
+## Feedback and support
+
+- [Report an issue or suggest an improvement](https://github.com/Mnomik/Harmonic-Flow/issues).
+- Include your application version, Windows version, steps to reproduce the issue and any relevant error message. Avoid including private files or personal information.
+- Explore the other tools in the [ON AIR software collection](https://github.com/Mnomik/On-AIR).
 
 ## License
 
