@@ -4,7 +4,7 @@
 
 **v1.2.0-beta · Windows · GPL-3.0-or-later**
 
-[Download Windows installer](https://github.com/Mnomik/Harmonic-Flow/releases/download/v1.2.0-beta/HarmonicFlow_1.2_Beta_Setup.exe) · [Release notes](https://github.com/Mnomik/Harmonic-Flow/releases/tag/v1.2.0-beta)
+[Download Windows installer](https://github.com/Mnomik/Harmonic-Flow/releases/download/v1.2.0-beta/HarmonicFlow_1.2_Beta_Setup.exe) · [Release notes](https://github.com/Mnomik/Harmonic-Flow/releases/tag/v1.2.0-beta) · [Release history](RELEASES.md)
 
 ![Harmonic Flow 1.2 Beta screenshot](CapturaHarmonic.PNG)
 
@@ -62,10 +62,15 @@ py -3 -m venv .venv
 
 The dependency list is based on the imports in the published source; a pinned, tested environment is not yet documented.
 
+## Build and reproducibility
+
+See [BUILD.md](BUILD.md) for the verified source/dependency inventory, checks performed and outstanding Windows packaging requirements.
+
 ## Feedback and support
 
 - [Report an issue or suggest an improvement](https://github.com/Mnomik/Harmonic-Flow/issues).
 - Include your application version, Windows version, steps to reproduce the issue and any relevant error message. Avoid including private files or personal information.
+- For vulnerabilities, follow the private reporting instructions in [SECURITY.md](SECURITY.md).
 - Explore the other tools in the [ON AIR software collection](https://github.com/Mnomik/On-AIR).
 
 ## License
